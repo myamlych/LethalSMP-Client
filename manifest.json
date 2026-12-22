@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "pack": {
+    "id": "lethalsmp",
+    "name": "LethalSMP",
+    "version": "0.1.0"
+  },
+  "minecraft": {
+    "version": "1.21.1",
+    "loader": {
+      "id": "neoforge",
+      "version": ""
+    }
+  },
+  "files": []
+}
